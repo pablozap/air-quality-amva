@@ -1,8 +1,6 @@
-
 scipy
 numpy
 pandas
 matplotlib
 seaborn
-missingno
-statsmodels
+scikit-learn

@@ -1,0 +1,8 @@
+Método,R2,RMSE,MAE
+Mínimos Cuadrados,-1.0403,21.0549,16.3065
+Lineal,-1.2036,21.8809,13.6314
+Spline lineal,-1.2036,21.8809,13.6314
+Lagrange grado 11,-6.5445,40.4874,25.7224
+Cuadrática,-7.4716,42.903,30.1838
+Lagrange grado 2,-7.4716,42.903,30.1838
+Lagrange grado 1,-19.1457,66.16,56.3568
